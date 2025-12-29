@@ -3,3 +3,19 @@ __pycache__/
 runs/
 .env
 .DS_Store
+
+# audio / binary
+*.mp3
+*.m4a
+*.wav
+*.webm
+chunks/
+input_from_apple.*
+
+# transcripts / outputs (project-specific)
+transcript_*.json
+transcript_*.txt
+transcript_full.txt
+summary.json
+summary.md
+merge_raw.txt
